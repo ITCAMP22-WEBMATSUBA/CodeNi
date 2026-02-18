@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button onclick="logClick()">Click me</button>
+    <button id="event-lis">Click me with Event Listener</button>
+
+    <script>
+        function logClick() {
+            console.log('Button clicked');
+        }
+
+        document.getElementById('event-lis').addEventListener('click', function () {
+            console.log('Button clicked with Event Listener');
+        });
+    </script>
+</body>
+
+</html>
